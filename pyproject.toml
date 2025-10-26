@@ -1,0 +1,11 @@
+[project]
+name = "yt-infer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faster-whisper>=1.2.0",
+    "insanely-fast-whisper>=0.0.15",
+    "yt-dlp>=2025.10.14",
+]
